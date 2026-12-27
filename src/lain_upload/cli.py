@@ -123,7 +123,7 @@ def main():
         parser.error(deprecated_hosts[selected_host])
 
     if not args.file_paths:
-        parser.error("no file(s) specified")
+        parser.error("No file(s) specified")
 
     selected_hosts = (
         [host_name for host_name in allowed_hosts if host_name not in deprecated_hosts]
@@ -144,6 +144,12 @@ def main():
 
         host_class_name = f"{host_info['class']}Uploader"
         if not hasattr(uploader, host_class_name):
+            print(
+                f"Warning: no uploader implemented for '{host_name}' "
+                f"(expected class '{host_class_name}'), skipping.",
+                file=sys.stderr,
+            )
+            has_error = True
             continue
         host_class = getattr(uploader, host_class_name)
 
@@ -170,7 +176,7 @@ def main():
             else:
                 print(
                     f"Warning: {host_name} does not support {option} option, "
-                    f"ignoring it",
+                    f"ignoring it.",
                     file=sys.stderr,
                 )
 
