@@ -18,7 +18,7 @@ from lain_upload.uploader import (
     FilesterUploader,
     GofileUploader,
     LitterboxUploader,
-    MixdropUploader,
+    MixDropUploader,
     NullUploader,
     PixeldrainUploader,
     PomfUploader,
@@ -214,9 +214,9 @@ class UploadIntegrationTests(unittest.TestCase):
         mixdrop_auth = os.getenv("MIXDROP_API_KEY")
         self.assertTrue(
             mixdrop_auth,
-            "Set MIXDROP_API_KEY for Mixdrop integration test",
+            "Set MIXDROP_API_KEY for MixDrop integration test",
         )
-        url = MixdropUploader(self.file_path, auth=mixdrop_auth).upload().strip()
+        url = MixDropUploader(self.file_path, auth=mixdrop_auth).upload().strip()
         self._assert_uploaded_url(url, ("https://mixdrop.top/f/",))
 
     def test_sharey_upload(self):

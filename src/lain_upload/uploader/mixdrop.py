@@ -1,7 +1,7 @@
 from lain_upload.uploader.base import BaseUploader
 
 
-class MixdropUploader(BaseUploader):
+class MixDropUploader(BaseUploader):
     def __init__(self, file_path, auth=""):
         self.file_path = file_path
         self.auth = auth
@@ -15,7 +15,7 @@ class MixdropUploader(BaseUploader):
             email, key = self.auth.split(":", 1)
         except ValueError as e:
             raise ValueError(
-                "Mixdrop uploads require authentication!\nFormat: --auth email:api_key"
+                "MixDrop uploads require authentication!\nFormat: --auth email:api_key"
             ) from e
         return {
             "file": (file_name, file),

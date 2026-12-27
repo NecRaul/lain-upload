@@ -30,7 +30,7 @@ def main():
         "gofile": {"class": "Gofile", "options": {"auth"}},
         "pixeldrain": {"class": "Pixeldrain", "options": {"auth"}},
         "buzzheavier": {"class": "Buzzheavier", "options": {}},
-        "mixdrop": {"class": "Mixdrop", "options": {"auth"}},
+        "mixdrop": {"class": "MixDrop", "options": {"auth"}},
         "sharey": {
             "class": "Sharey",
             "options": {"auth", "expire_after", "single_view"},
