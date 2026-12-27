@@ -38,8 +38,16 @@ def main():
         "filester": {"class": "Filester", "options": {"auth"}},
     }
     deprecated_hosts = {
+        "uguu": "uguu is currently unavailable.\n"
+        + "See: https://github.com/nokonoko/Uguu/issues/129",
+        "fileditch": "fileditch is no longer available. "
+        + "The service has been discontinued.",
         "tempditch": "tempditch is no longer available. "
         + "The service has been discontinued.",
+        "0x0": "0x0 is currently unavailable. "
+        + "The service is down for unknown reasons.",
+        "x0": "x0 is currently unavailable. "
+        + "The service is down for unknown reasons.",
     }
     parser = argparse.ArgumentParser(
         description="Upload file to various file hosters",

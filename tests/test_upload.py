@@ -36,8 +36,9 @@ def _generate_random_content(length=64):
 
 
 class _FakeResponse:
-    def __init__(self, payload):
+    def __init__(self, payload=None, text=""):
         self._payload = payload
+        self.text = text
 
     def json(self):
         return self._payload
@@ -131,50 +132,48 @@ class UploadIntegrationTests(unittest.TestCase):
         url = PomfUploader(self.file_path).upload().strip()
         self._assert_uploaded_url(url, ("https://pomf2.lain.la/f/",))
 
-    def test_uguu_upload(self):
-        url = UguuUploader(self.file_path).upload().strip()
-        self._assert_uploaded_url(url, expected_domain_suffixes=("uguu.se",))
+    def test_uguu_response_parsing_only(self):
+        response = _FakeResponse(text="https://d.uguu.se/example.txt")
+        self.assertEqual(
+            UguuUploader._extract_url(response),
+            "https://d.uguu.se/example.txt",
+        )
 
     def test_pone_upload(self):
         url = PoneUploader(self.file_path).upload().strip()
         self._assert_uploaded_url(url, expected_domain_suffixes=("pone.rs",))
 
-    @unittest.skipIf(
-        os.getenv("GITHUB_ACTIONS") == "true",
-        "Skipping FileDitchUploader test on GitHub CI",
-    )
-    def test_fileditch_upload(self):
-        url = FileDitchUploader(self.file_path).upload().strip()
-        self._assert_uploaded_url(
-            url,
-            ("https://itsfileditchfiles.st/",),
-            verify_access=False,
+    def test_fileditch_response_parsing_only(self):
+        response = _FakeResponse(
+            payload={"url": "https://itsfileditchfiles.st/f/example.txt"}
+        )
+        self.assertEqual(
+            FileDitchUploader._extract_url(response),
+            "https://itsfileditchfiles.st/f/example.txt",
         )
 
     def test_tempditch_response_parsing_only(self):
         response = _FakeResponse(
-            payload={"url": "https://fileditchfiles.st/f/example.txt"}
+            payload={"url": "https://itsfileditchfiles.st/f/example.txt"}
         )
         self.assertEqual(
             TempDitchUploader._extract_url(response),
-            "https://fileditchfiles.st/f/example.txt",
+            "https://itsfileditchfiles.st/f/example.txt",
         )
 
-    @unittest.skip("0x0.st uploads are currently suspended")
-    @unittest.skipIf(
-        os.getenv("GITHUB_ACTIONS") == "true", "Skipping NullUploader test on GitHub CI"
-    )
-    def test_null_upload(self):
-        url = (
-            NullUploader(self.file_path, expire_after="72h", long_filenames=True)
-            .upload()
-            .strip()
+    def test_null_response_parsing_only(self):
+        response = _FakeResponse(text="https://0x0.st/example.txt")
+        self.assertEqual(
+            NullUploader._extract_url(response),
+            "https://0x0.st/example.txt",
         )
-        self._assert_uploaded_url(url, ("https://0x0.st/",))
 
-    def test_x0_upload(self):
-        url = X0Uploader(self.file_path, long_filenames=True).upload().strip()
-        self._assert_uploaded_url(url, ("https://x0.at/",))
+    def test_x0_response_parsing_only(self):
+        response = _FakeResponse(text="https://x0.at/example.txt")
+        self.assertEqual(
+            X0Uploader._extract_url(response),
+            "https://x0.at/example.txt",
+        )
 
     def test_waifuvault_upload(self):
         url = WaifuVaultUploader(self.file_path, expire_after="24h").upload().strip()

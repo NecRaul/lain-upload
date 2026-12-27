@@ -73,7 +73,7 @@ lain-upload kuroneko.png
 lain-upload /path/to/kuroneko.png /path/to/another/directory/shironeko.png yamineko.png ../kamineko.png
 
 # Select a specific host
-lain-upload --host uguu kuroneko.png
+lain-upload --host pomf kuroneko.png
 
 # Use host authentication when supported
 lain-upload --host mixdrop --auth necraul@kuroneko.dev:generated_api_key kuroneko.png
@@ -82,7 +82,7 @@ lain-upload --host mixdrop --auth necraul@kuroneko.dev:generated_api_key kuronek
 lain-upload --host litterbox --expire-after 24h kuroneko.png
 
 # Enable longer generated filenames when supported
-lain-upload --host 0x0 --long-filenames -- kuroneko.png shironeko.png
+lain-upload --host litterbox --long-filenames -- kuroneko.png shironeko.png
 
 # Upload a file that is automatically deleted after the first view
 lain-upload --host waifuvault --single-view yamineko.png
@@ -177,7 +177,7 @@ lain-upload --config config.json --show-config
 lain-upload kuroneko.png
 
 # Override the config file's default_host
-lain-upload --host uguu shironeko.png
+lain-upload --host pomf shironeko.png
 
 # Use a custom configuration file
 lain-upload --config /path/to/config.json kamineko.png
@@ -194,12 +194,12 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [catbox](https://catbox.moe/) - Support for user authentication with userhashes.
 - [litterbox](https://litterbox.catbox.moe/) - Support for custom expiration time and longer upload filenames.
 - [pomf](https://pomf.lain.la/) - No extra options.
-- [uguu](https://uguu.se/) - No extra options.
+- [uguu](https://uguu.se/) - No extra options (_deprecated_).
 - [pone](https://pone.rs/) - No extra options.
-- [fileditch](https://new.fileditch.com/) - No extra options.
+- [fileditch](https://new.fileditch.com/) - No extra options (_deprecated_).
 - [tempditch](https://temp.fileditch.com/) - No extra options (_deprecated_).
-- [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames.
-- [x0](https://x0.at/) - Support for longer upload filenames.
+- [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames (_deprecated_).
+- [x0](https://x0.at/) - Support for longer upload filenames (_deprecated_).
 - [waifuvault](https://waifuvault.moe/) - Support for custom expiration time, hidden upload filenames, and single-view uploads.
 - [gofile](https://gofile.io/) - Support for user authentication with bearer API tokens.
 - [pixeldrain](https://pixeldrain.com/) - Support for user authentication with API keys (**Required**).
