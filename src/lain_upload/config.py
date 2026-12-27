@@ -23,7 +23,7 @@ DEFAULT_CONFIG = {
         "fileditch": {},
         "tempditch": {},
         "0x0": {"expire_after": None, "long_filenames": False},
-        "x0": {},
+        "x0": {"long_filenames": False},
         "waifuvault": {
             "expire_after": "12h",
             "long_filenames": False,
