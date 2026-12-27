@@ -13,12 +13,12 @@ class GofileUploader(BaseUploader):
     def _build_fields(self, file_name, file):
         return {"file": (file_name, file)}
 
-    @staticmethod
-    def _extract_url(response):
-        return response.json()["data"]["downloadPage"]
-
     def _build_headers(self):
         if not self.auth:
             return {}
 
         return {"Authorization": f"Bearer {self.auth}"}
+
+    @staticmethod
+    def _extract_url(response):
+        return response.json()["data"]["downloadPage"]

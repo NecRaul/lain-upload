@@ -15,13 +15,13 @@ class PixeldrainUploader(BaseUploader):
     def _build_fields(self, file_name, file):
         return {"file": (file_name, file)}
 
-    @staticmethod
-    def _extract_url(response):
-        return f"https://pixeldrain.com/u/{response.json()['id']}"
-
     def _build_headers(self):
         if not self.auth:
             return {}
 
         token = base64.b64encode(f":{self.auth}".encode()).decode()
         return {"Authorization": f"Basic {token}"}
+
+    @staticmethod
+    def _extract_url(response):
+        return f"https://pixeldrain.com/u/{response.json()['id']}"
