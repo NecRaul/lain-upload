@@ -13,11 +13,9 @@ DEFAULT_CONFIG = {
     "default_host": "catbox",
     "hosts": {
         "catbox": {"auth": None},
-        "litterbox": {
-            "expire_after": "12h",
-            "long_filenames": False,
-        },
+        "litterbox": {"expire_after": "12h", "long_filenames": False},
         "pomf": {},
+        "pomfspace": {"expire_after": "12h", "long_filenames": False},
         "uguu": {},
         "uguume": {},
         "pone": {},

@@ -194,6 +194,7 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [catbox](https://catbox.moe/) - Support for user authentication with userhashes.
 - [litterbox](https://litterbox.catbox.moe/) - Support for custom expiration time and longer upload filenames.
 - [pomf](https://pomf.lain.la/) - No extra options.
+- [pomfspace](https://pomf.space/) - Support for custom expiration time and longer upload filenames.
 - [uguu](https://uguu.se/) - No extra options (_deprecated_).
 - [uguume](https://uguu.me/) - No extra options.
 - [pone](https://pone.rs/) - No extra options.

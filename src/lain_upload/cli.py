@@ -17,6 +17,10 @@ def main():
             "options": {"expire_after", "long_filenames"},
         },
         "pomf": {"class": "Pomf", "options": {}},
+        "pomfspace": {
+            "class": "PomfSpace",
+            "options": {"expire_after", "long_filenames"},
+        },
         "uguu": {"class": "Uguu", "options": {}},
         "uguume": {"class": "UguuMe", "options": {}},
         "pone": {"class": "Pone", "options": {}},

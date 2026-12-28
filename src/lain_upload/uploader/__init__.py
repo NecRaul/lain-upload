@@ -8,6 +8,7 @@ from lain_upload.uploader.mixdrop import MixDropUploader
 from lain_upload.uploader.null import NullUploader
 from lain_upload.uploader.pixeldrain import PixeldrainUploader
 from lain_upload.uploader.pomf import PomfUploader
+from lain_upload.uploader.pomfspace import PomfSpaceUploader
 from lain_upload.uploader.pone import PoneUploader
 from lain_upload.uploader.sharey import ShareyUploader
 from lain_upload.uploader.tempditch import TempDitchUploader
@@ -27,6 +28,7 @@ __all__ = [
     "NullUploader",
     "PixeldrainUploader",
     "PomfUploader",
+    "PomfSpaceUploader",
     "PoneUploader",
     "ShareyUploader",
     "TempDitchUploader",
