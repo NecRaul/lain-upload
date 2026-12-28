@@ -25,6 +25,7 @@ from lain_upload.uploader import (
     PoneUploader,
     ShareyUploader,
     TempDitchUploader,
+    UguuMeUploader,
     UguuUploader,
     WaifuVaultUploader,
     X0Uploader,
@@ -138,6 +139,10 @@ class UploadIntegrationTests(unittest.TestCase):
             UguuUploader._extract_url(response),
             "https://d.uguu.se/example.txt",
         )
+
+    def test_uguume_upload(self):
+        url = UguuMeUploader(self.file_path).upload().strip()
+        self._assert_uploaded_url(url, expected_domain_suffixes=("uguu.me",))
 
     def test_pone_upload(self):
         url = PoneUploader(self.file_path).upload().strip()
