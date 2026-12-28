@@ -19,6 +19,7 @@ DEFAULT_CONFIG = {
         },
         "pomf": {},
         "uguu": {},
+        "uguume": {},
         "pone": {},
         "fileditch": {},
         "tempditch": {},

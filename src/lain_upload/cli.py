@@ -18,6 +18,7 @@ def main():
         },
         "pomf": {"class": "Pomf", "options": {}},
         "uguu": {"class": "Uguu", "options": {}},
+        "uguume": {"class": "UguuMe", "options": {}},
         "pone": {"class": "Pone", "options": {}},
         "fileditch": {"class": "FileDitch", "options": {}},
         "tempditch": {"class": "TempDitch", "options": {}},

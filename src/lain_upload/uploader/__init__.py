@@ -12,6 +12,7 @@ from lain_upload.uploader.pone import PoneUploader
 from lain_upload.uploader.sharey import ShareyUploader
 from lain_upload.uploader.tempditch import TempDitchUploader
 from lain_upload.uploader.uguu import UguuUploader
+from lain_upload.uploader.uguume import UguuMeUploader
 from lain_upload.uploader.waifuvault import WaifuVaultUploader
 from lain_upload.uploader.x0 import X0Uploader
 
@@ -30,6 +31,7 @@ __all__ = [
     "ShareyUploader",
     "TempDitchUploader",
     "UguuUploader",
+    "UguuMeUploader",
     "WaifuVaultUploader",
     "X0Uploader",
 ]

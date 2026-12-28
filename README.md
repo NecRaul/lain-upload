@@ -195,6 +195,7 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [litterbox](https://litterbox.catbox.moe/) - Support for custom expiration time and longer upload filenames.
 - [pomf](https://pomf.lain.la/) - No extra options.
 - [uguu](https://uguu.se/) - No extra options (_deprecated_).
+- [uguume](https://uguu.me/) - No extra options.
 - [pone](https://pone.rs/) - No extra options.
 - [fileditch](https://new.fileditch.com/) - No extra options (_deprecated_).
 - [tempditch](https://temp.fileditch.com/) - No extra options (_deprecated_).
