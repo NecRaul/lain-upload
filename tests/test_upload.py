@@ -21,6 +21,7 @@ from lain_upload.uploader import (
     MixDropUploader,
     NullUploader,
     PixeldrainUploader,
+    PomfSpaceUploader,
     PomfUploader,
     PoneUploader,
     ShareyUploader,
@@ -132,6 +133,10 @@ class UploadIntegrationTests(unittest.TestCase):
     def test_pomf_upload(self):
         url = PomfUploader(self.file_path).upload().strip()
         self._assert_uploaded_url(url, ("https://pomf2.lain.la/f/",))
+
+    def test_pomfspace_upload(self):
+        url = PomfSpaceUploader(self.file_path).upload().strip()
+        self._assert_uploaded_url(url, ("https://pomf.space/",))
 
     def test_uguu_response_parsing_only(self):
         response = _FakeResponse(text="https://d.uguu.se/example.txt")
