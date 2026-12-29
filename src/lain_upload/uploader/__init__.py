@@ -6,6 +6,7 @@ from lain_upload.uploader.gofile import GofileUploader
 from lain_upload.uploader.litterbox import LitterboxUploader
 from lain_upload.uploader.mixdrop import MixDropUploader
 from lain_upload.uploader.null import NullUploader
+from lain_upload.uploader.onlyfiles import OnlyFilesUploader
 from lain_upload.uploader.pixeldrain import PixeldrainUploader
 from lain_upload.uploader.pomf import PomfUploader
 from lain_upload.uploader.pomfspace import PomfSpaceUploader
@@ -26,6 +27,7 @@ __all__ = [
     "LitterboxUploader",
     "MixDropUploader",
     "NullUploader",
+    "OnlyFilesUploader",
     "PixeldrainUploader",
     "PomfUploader",
     "PomfSpaceUploader",
