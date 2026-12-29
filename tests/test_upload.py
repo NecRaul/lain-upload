@@ -20,6 +20,7 @@ from lain_upload.uploader import (
     LitterboxUploader,
     MixDropUploader,
     NullUploader,
+    OnlyFilesUploader,
     PixeldrainUploader,
     PomfSpaceUploader,
     PomfUploader,
@@ -184,6 +185,10 @@ class UploadIntegrationTests(unittest.TestCase):
             X0Uploader._extract_url(response),
             "https://x0.at/example.txt",
         )
+
+    def test_onlyfiles_upload(self):
+        url = OnlyFilesUploader(self.file_path, expire_after="1h").upload().strip()
+        self._assert_uploaded_url(url, ("https://onlyfiles.com/",))
 
     def test_waifuvault_upload(self):
         url = WaifuVaultUploader(self.file_path, expire_after="24h").upload().strip()
