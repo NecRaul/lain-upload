@@ -27,6 +27,7 @@ from lain_upload.uploader import (
     PoneUploader,
     ShareyUploader,
     TempDitchUploader,
+    TmpFilesUploader,
     UguuMeUploader,
     UguuUploader,
     WaifuVaultUploader,
@@ -189,6 +190,10 @@ class UploadIntegrationTests(unittest.TestCase):
     def test_onlyfiles_upload(self):
         url = OnlyFilesUploader(self.file_path, expire_after="1h").upload().strip()
         self._assert_uploaded_url(url, ("https://onlyfiles.com/",))
+
+    def test_tmpfiles_upload(self):
+        url = TmpFilesUploader(self.file_path, expire_after="1h").upload().strip()
+        self._assert_uploaded_url(url, ("https://tmpfiles.org/",))
 
     def test_waifuvault_upload(self):
         url = WaifuVaultUploader(self.file_path, expire_after="24h").upload().strip()
