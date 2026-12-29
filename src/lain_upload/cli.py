@@ -27,6 +27,7 @@ def main():
         "fileditch": {"class": "FileDitch", "options": {}},
         "tempditch": {"class": "TempDitch", "options": {}},
         "onlyfiles": {"class": "OnlyFiles", "options": {"expire_after"}},
+        "tmpfiles": {"class": "TmpFiles", "options": {"expire_after"}},
         "0x0": {"class": "Null", "options": {"expire_after", "long_filenames"}},
         "x0": {"class": "X0", "options": {"long_filenames"}},
         "waifuvault": {
