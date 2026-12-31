@@ -202,6 +202,7 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [tempditch](https://temp.fileditch.com/) - No extra options (_deprecated_).
 - [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames (_deprecated_).
 - [x0](https://x0.at/) - Support for longer upload filenames (_deprecated_).
+- [x02](https://x02.me/) - Support for user authentication with API keys (**Required**) and custom expiration time.
 - [onlyfiles](https://onlyfiles.com/) - Support for custom expiration time.
 - [tmpfiles](https://tmpfiles.org/) - Support for custom expiration time.
 - [waifuvault](https://waifuvault.moe/) - Support for custom expiration time, hidden upload filenames, and single-view uploads.

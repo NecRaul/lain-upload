@@ -18,6 +18,7 @@ from lain_upload.uploader.uguu import UguuUploader
 from lain_upload.uploader.uguume import UguuMeUploader
 from lain_upload.uploader.waifuvault import WaifuVaultUploader
 from lain_upload.uploader.x0 import X0Uploader
+from lain_upload.uploader.x02 import X02Uploader
 
 __all__ = [
     "BuzzheavierUploader",
@@ -40,4 +41,5 @@ __all__ = [
     "UguuMeUploader",
     "WaifuVaultUploader",
     "X0Uploader",
+    "X02Uploader",
 ]

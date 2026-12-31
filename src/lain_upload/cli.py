@@ -30,6 +30,7 @@ def main():
         "tmpfiles": {"class": "TmpFiles", "options": {"expire_after"}},
         "0x0": {"class": "Null", "options": {"expire_after", "long_filenames"}},
         "x0": {"class": "X0", "options": {"long_filenames"}},
+        "x02": {"class": "X02", "options": {"auth", "expire_after"}},
         "waifuvault": {
             "class": "WaifuVault",
             "options": {"expire_after", "long_filenames", "single_view"},

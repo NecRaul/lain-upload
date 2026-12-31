@@ -25,6 +25,7 @@ DEFAULT_CONFIG = {
         "tmpfiles": {"expire_after": "24h"},
         "0x0": {"expire_after": None, "long_filenames": False},
         "x0": {"long_filenames": False},
+        "x02": {"auth": None, "expire_after": "24h"},
         "waifuvault": {
             "expire_after": "12h",
             "long_filenames": False,
