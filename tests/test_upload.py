@@ -33,6 +33,7 @@ from lain_upload.uploader import (
     WaifuVaultUploader,
     X0Uploader,
     X02Uploader,
+    ZipyshareUploader,
 )
 
 
@@ -264,6 +265,10 @@ class UploadIntegrationTests(unittest.TestCase):
             url,
             ("https://filester.me/d/",),
         )
+
+    def test_zipyshare_upload(self):
+        url = ZipyshareUploader(self.file_path).upload().strip()
+        self._assert_uploaded_url(url, ("https://zipyshare.com/",))
 
 
 if __name__ == "__main__":
