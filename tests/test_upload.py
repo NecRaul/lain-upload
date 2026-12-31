@@ -32,6 +32,7 @@ from lain_upload.uploader import (
     UguuUploader,
     WaifuVaultUploader,
     X0Uploader,
+    X02Uploader,
 )
 
 
@@ -186,6 +187,15 @@ class UploadIntegrationTests(unittest.TestCase):
             X0Uploader._extract_url(response),
             "https://x0.at/example.txt",
         )
+
+    def test_x02_upload(self):
+        x02_auth = os.getenv("X02_API_KEY")
+        self.assertTrue(
+            x02_auth,
+            "Set X02_API_KEY for X02 integration test",
+        )
+        url = X02Uploader(self.file_path, auth=x02_auth).upload().strip()
+        self._assert_uploaded_url(url, expected_domain_suffixes=("x02.me",))
 
     def test_onlyfiles_upload(self):
         url = OnlyFilesUploader(self.file_path, expire_after="1h").upload().strip()

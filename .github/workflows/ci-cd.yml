@@ -47,6 +47,7 @@ jobs:
         env:
           PIXELDRAIN_API_KEY: ${{ secrets.PIXELDRAIN_API_KEY }}
           MIXDROP_API_KEY: ${{ secrets.MIXDROP_API_KEY }}
+          X02_API_KEY: ${{ secrets.X02_API_KEY }}
 
   lint-format:
     name: Check linting and formatting
