@@ -212,6 +212,7 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [mixdrop](https://mixdrop.ag/) - Support for user authentication with mail and API keys (**Required**).
 - [sharey](https://sharey.org/) - Support for password-protected uploads, custom expiration time, and single-view uploads.
 - [filester](https://filester.me/) - Support for user authentication with bearer API tokens.
+- [zipyshare](https://zipyshare.com/) - No extra options.
 
 ## Dependencies
 

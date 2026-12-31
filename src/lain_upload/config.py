@@ -37,6 +37,7 @@ DEFAULT_CONFIG = {
         "mixdrop": {"auth": None},
         "sharey": {"auth": None, "expire_after": "168h", "single_view": False},
         "filester": {"auth": None},
+        "zipyshare": {},
     },
 }
 

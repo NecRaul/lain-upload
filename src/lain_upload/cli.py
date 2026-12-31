@@ -44,6 +44,7 @@ def main():
             "options": {"auth", "expire_after", "single_view"},
         },
         "filester": {"class": "Filester", "options": {"auth"}},
+        "zipyshare": {"class": "Zipyshare", "options": {}},
     }
     deprecated_hosts = {
         "uguu": "uguu is currently unavailable.\n"
