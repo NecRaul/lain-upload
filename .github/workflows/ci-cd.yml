@@ -61,6 +61,7 @@ jobs:
         uses: astral-sh/setup-uv@v8.2.0
         with:
           python-version: "3.12"
+          save-cache: false
 
       - name: Uv lock check
         run: uv lock --check
@@ -98,7 +99,7 @@ jobs:
         uses: astral-sh/setup-uv@v8.2.0
         with:
           python-version: "3.12"
-          enable-cache: true
+          enable-cache: false
 
       - name: Build package
         run: uv build
