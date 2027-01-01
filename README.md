@@ -200,14 +200,9 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [litterbox](https://litterbox.catbox.moe/) - Support for custom expiration time and longer upload filenames.
 - [pomf](https://pomf.lain.la/) - No extra options.
 - [pomfspace](https://pomf.space/) - Support for custom expiration time and longer upload filenames.
-- [uguu](https://uguu.se/) - No extra options (_deprecated_).
 - [uguume](https://uguu.me/) - No extra options.
 - [pone](https://pone.rs/) - No extra options.
 - [copyparty](https://github.com/9001/copyparty/) - Support for custom upload destinations and password or username:password authentication.
-- [fileditch](https://new.fileditch.com/) - No extra options (_deprecated_).
-- [tempditch](https://temp.fileditch.com/) - No extra options (_deprecated_).
-- [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames (_deprecated_).
-- [x0](https://x0.at/) - Support for longer upload filenames (_deprecated_).
 - [x02](https://x02.me/) - Support for user authentication with API keys (**Required**) and custom expiration time.
 - [onlyfiles](https://onlyfiles.com/) - Support for custom expiration time.
 - [tmpfiles](https://tmpfiles.org/) - Support for custom expiration time.
@@ -219,6 +214,16 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [sharey](https://sharey.org/) - Support for password-protected uploads, custom expiration time, and single-view uploads.
 - [filester](https://filester.me/) - Support for user authentication with bearer API tokens.
 - [zipyshare](https://zipyshare.com/) - No extra options.
+
+### Deprecated Hosts
+
+These hosts are disabled in the CLI and skipped by `--host all`.
+
+- [uguu](https://uguu.se/) - No extra options.
+- [fileditch](https://new.fileditch.com/) - No extra options.
+- [tempditch](https://temp.fileditch.com/) - No extra options.
+- [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames.
+- [x0](https://x0.at/) - Support for longer upload filenames.
 
 ## Dependencies
 
