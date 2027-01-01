@@ -21,6 +21,7 @@ DEFAULT_CONFIG = {
         "pone": {},
         "fileditch": {},
         "tempditch": {},
+        "copyparty": {"auth": None, "base_url": None, "destination": None},
         "onlyfiles": {"expire_after": "24h"},
         "tmpfiles": {"expire_after": "24h"},
         "0x0": {"expire_after": None, "long_filenames": False},

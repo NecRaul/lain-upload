@@ -90,6 +90,9 @@ lain-upload --host waifuvault --single-view yamineko.png
 # Upload a file protected by a password required for access
 lain-upload --host sharey --auth beloved kamineko.png
 
+# Upload to a custom copyparty destination with authentication (missing destinations are created if you have write access)
+lain-upload --host copyparty --base-url https://party.kuroneko.dev/ --destination path/to/upload --auth NecRaul:hunter2 kuroneko.png
+
 # Upload to every available non-deprecated host
 lain-upload --host all kamineko.png
 
@@ -103,6 +106,8 @@ lain-upload -v
 ```sh
     --host            HOST                  File hosting service to upload to (default: catbox)
     --auth            AUTH                  Authentication credentials for the host (format varies per host)
+    --base-url        URL                   Base URL for the upload host (e.g. party.kuroneko.dev)
+    --destination     PATH                  Remote destination path for hosts that support folders
     --expire-after    DURATION              How long before the file expires when supported (e.g. 1h, 24h, 72h)
     --long-filenames  -                     Enable longer generated filenames when supported by the host
     --single-view     -                     Delete upload after it has been viewed once
@@ -198,6 +203,7 @@ lain-upload --host litterbox --expire-after 24h kuroneko.png
 - [uguu](https://uguu.se/) - No extra options (_deprecated_).
 - [uguume](https://uguu.me/) - No extra options.
 - [pone](https://pone.rs/) - No extra options.
+- [copyparty](https://github.com/9001/copyparty/) - Support for custom upload destinations and password or username:password authentication.
 - [fileditch](https://new.fileditch.com/) - No extra options (_deprecated_).
 - [tempditch](https://temp.fileditch.com/) - No extra options (_deprecated_).
 - [0x0](https://0x0.st/) - Support for custom expiration time and longer upload filenames (_deprecated_).

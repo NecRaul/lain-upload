@@ -26,6 +26,10 @@ def main():
         "pone": {"class": "Pone", "options": {}},
         "fileditch": {"class": "FileDitch", "options": {}},
         "tempditch": {"class": "TempDitch", "options": {}},
+        "copyparty": {
+            "class": "Copyparty",
+            "options": {"auth", "base_url", "destination"},
+        },
         "onlyfiles": {"class": "OnlyFiles", "options": {"expire_after"}},
         "tmpfiles": {"class": "TmpFiles", "options": {"expire_after"}},
         "0x0": {"class": "Null", "options": {"expire_after", "long_filenames"}},
@@ -93,6 +97,18 @@ def main():
         nargs="?",
         default=argparse.SUPPRESS,
         help="authentication information",
+    )
+    parser.add_argument(
+        "--base-url",
+        nargs="?",
+        default=argparse.SUPPRESS,
+        help="base URL for uploading (e.g. party.kuroneko.dev)",
+    )
+    parser.add_argument(
+        "--destination",
+        nargs="?",
+        default=argparse.SUPPRESS,
+        help="upload destination path (e.g. folder/subfolder)",
     )
     parser.add_argument(
         "--expire-after",

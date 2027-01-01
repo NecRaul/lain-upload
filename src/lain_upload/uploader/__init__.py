@@ -1,5 +1,6 @@
 from lain_upload.uploader.buzzheavier import BuzzheavierUploader
 from lain_upload.uploader.catbox import CatboxUploader
+from lain_upload.uploader.copyparty import CopypartyUploader
 from lain_upload.uploader.fileditch import FileDitchUploader
 from lain_upload.uploader.filester import FilesterUploader
 from lain_upload.uploader.gofile import GofileUploader
@@ -24,6 +25,7 @@ from lain_upload.uploader.zipyshare import ZipyshareUploader
 __all__ = [
     "BuzzheavierUploader",
     "CatboxUploader",
+    "CopypartyUploader",
     "FileDitchUploader",
     "FilesterUploader",
     "GofileUploader",
