@@ -8,12 +8,13 @@ from string import ascii_letters
 from urllib.parse import urlparse
 
 import requests
-from requests.exceptions import ConnectTimeout, SSLError
+from requests.exceptions import ConnectionError, ConnectTimeout, SSLError
 
 from lain_upload import __version__
 from lain_upload.uploader import (
     BuzzheavierUploader,
     CatboxUploader,
+    CopypartyUploader,
     FileDitchUploader,
     FilesterUploader,
     GofileUploader,
@@ -156,6 +157,25 @@ class UploadIntegrationTests(unittest.TestCase):
     def test_pone_upload(self):
         url = PoneUploader(self.file_path).upload().strip()
         self._assert_uploaded_url(url, expected_domain_suffixes=("pone.rs",))
+
+    @unittest.skipIf(
+        os.getenv("GITHUB_ACTIONS") == "true",
+        "Skipping CopypartyUploader test on GitHub CI",
+    )
+    def test_copyparty_upload(self):
+        try:
+            url = (
+                CopypartyUploader(
+                    self.file_path,
+                    base_url="https://party.kuroneko.dev/",
+                    destination="dump",
+                )
+                .upload()
+                .strip()
+            )
+        except ConnectionError as e:
+            self.skipTest(f"Copyparty server unreachable: {e}")
+        self._assert_uploaded_url(url, ("https://party.kuroneko.dev/dump/",))
 
     def test_fileditch_response_parsing_only(self):
         response = _FakeResponse(
