@@ -206,7 +206,7 @@ wheels = [
 
 [[package]]
 name = "lain-upload"
-version = "1.29"
+version = "1.30"
 source = { editable = "." }
 dependencies = [
     { name = "requests" },
